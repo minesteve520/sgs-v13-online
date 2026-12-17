@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: sgs-v13-online
+    runtime: node
+    plan: free
+    buildCommand: npm install --prefix server
+    startCommand: node server/server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: SGS_RELAY_MODE
+        value: "1"

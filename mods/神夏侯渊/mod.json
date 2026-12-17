@@ -1,0 +1,9 @@
+﻿{
+  "name": "神夏侯渊",
+  "version": "1.0.2",
+  "author": "玩家 MOD",
+  "enabled": true,
+  "script": "script.js",
+  "description": "神·夏侯渊（谁与争锋）：兵贵神速、唯快不破。包含使用/打出区分、AOE 目标集合与额外使用牌窗口。"
+}
+

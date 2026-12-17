@@ -1,0 +1,37 @@
+{
+  "name": "示例MOD",
+  "version": "1.0.0",
+  "author": "玩家",
+  "description": "演示如何用 mods 文件夹添加武将。把本文件夹开头的 _ 去掉即可启用。",
+  "enabled": true,
+  "heroes": [
+    {
+      "name": "燎原",
+      "title": "示例MOD武将",
+      "kingdom": "群",
+      "gender": "male",
+      "hp": 4,
+      "portrait": "燎",
+      "globals": [],
+      "skills": [
+        {
+          "name": "燎原",
+          "desc": "当你的回合开始时，摸一张牌。",
+          "kind": "触发",
+          "oncePerTurn": false,
+          "blocks": [
+            {
+              "type": "hat_turn_start",
+              "fields": {},
+              "bodies": {
+                "body": [
+                  { "type": "act_draw", "fields": { "num": "1" } }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

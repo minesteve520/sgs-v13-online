@@ -1,0 +1,16 @@
+{
+  "name": "sgs-v13-desktop-server",
+  "version": "13.0.0",
+  "private": true,
+  "description": "三国杀-全明星V13 桌面版内置联机服务器：只转发消息，不参与游戏结算。",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

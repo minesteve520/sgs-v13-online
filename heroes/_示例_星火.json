@@ -1,0 +1,28 @@
+{
+  "name": "星火",
+  "title": "模板武将",
+  "kingdom": "群",
+  "gender": "female",
+  "hp": 4,
+  "portrait": "星",
+  "globals": [],
+  "skills": [
+    {
+      "name": "星火",
+      "desc": "当你的回合开始时，摸一张牌。",
+      "kind": "触发",
+      "oncePerTurn": false,
+      "blocks": [
+        {
+          "type": "hat_turn_start",
+          "fields": {},
+          "bodies": {
+            "body": [
+              { "type": "act_draw", "fields": { "num": "1" } }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

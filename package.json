@@ -1,0 +1,12 @@
+{
+  "name": "sgs-v13-fixed-online",
+  "version": "13.0.0",
+  "private": true,
+  "description": "三国杀-全明星V13 固定联机站：固定网址 + WebSocket 中转，Render 部署用",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
